@@ -158,5 +158,5 @@ l.printList();
 l.insert(1, 15);
 l.printList();
 
-l.delete(2);
+l.delete(2)
 l.printList();
