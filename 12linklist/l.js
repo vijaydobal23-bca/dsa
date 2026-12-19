@@ -22,7 +22,7 @@ class LinkList {
 
     newNode.next = this.head;
     this.head = newNode;
-  }
+  }``
 
   push(val) {
     this.size++;
